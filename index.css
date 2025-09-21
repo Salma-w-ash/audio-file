@@ -1,0 +1,533 @@
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Manrope:wght@200..800&family=Merriweather+Sans:ital,wght@0,300..800;1,300..800&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Space+Grotesk:wght@300..700&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+  background-color: #0e0e0e;
+  /* height:729px; */
+}
+
+h1 {
+  width: 140px;
+  height: 25px;
+  color: white;
+}
+
+ul li {
+  font-family: Manrope;
+  font-weight: 700;
+  font-size: 13px;
+  line-height: 25px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  list-style: none;
+}
+.icon {
+  color: white;
+}
+
+.hero {
+  background-color: #0e0e0e;
+  /* position: relative; */
+  height: 800px;
+  .right{
+    img{
+       width: 708.7999877929688;
+height: 800px;
+position: relative;
+left: 50px;
+top: -10px;
+opacity: 1;
+    }
+   
+
+  }
+  .left{
+    position: relative;
+    .product{
+  position: absolute;
+      top: -203px;
+                  left: 3px;
+
+      font-family: Manrope;
+font-weight: 400;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 10px;
+text-transform: uppercase;
+  
+
+}
+   
+    h1{
+      position: absolute;
+                  left: 2px;
+            top: -158px;
+
+      font-family: Manrope;
+font-weight: 700;
+font-size: 56px;
+line-height: 58px;
+letter-spacing: 2px;
+text-transform: uppercase;
+color: white;
+
+    }
+     p{
+      position: absolute;
+      top: 87px;
+      left: 3px;
+      width: 349px;
+height: 75px;
+
+opacity: 0.75;
+font-family: Manrope;
+font-weight: 400;
+font-size: 15px;
+line-height: 25px;
+letter-spacing: 0px;
+
+    }
+
+button{
+  position: absolute;
+              top: 190px;
+            left: 4px;
+
+  width: 160px;
+  height: 48px;
+  background-color: #d87d4a;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+  }
+}
+
+
+.right {
+  img {
+    width: 708px;
+    height: 886;
+    /* left: 609.6px; */
+  }
+}
+.audioTypes {
+  width: 350px;
+  height: 204px;
+  opacity: 1;
+
+  position: relative;
+  top: 80px;
+  border-radius: 8px;
+  background-color: #f1f1f1;
+  img {
+    position: absolute;
+    width: 122.94px;
+    height: 160px;
+    opacity: 1;
+    left: 113.68px;
+    top: -80px;
+    /* box-shadow: 0 20px 20px -10px rgba(0,0,0,0.4); */
+  }
+  h5 {
+    position: absolute;
+    width: 133px;
+    height: 25px;
+    opacity: 1;
+    top: 110px;
+    /* left: 108.5px; */
+    font-family: Manrope;
+    font-weight: 700;
+    font-size: 18px;
+    /* line-height: 100%; */
+    letter-spacing: 1.29px;
+    text-align: center;
+    text-transform: uppercase;
+    color: #000000;
+  }
+  p{
+    position: absolute;
+    top: 150px;
+    font-family: Manrope;
+font-weight: 700;
+font-size: 13px;
+/* line-height: 100%; */
+letter-spacing: 1px;
+text-transform: uppercase;
+width: 39px;
+height: 18px;
+opacity: 0.5;
+
+  }
+}
+.speaker .container{
+    position: relative;
+    background-color: #D87D4A;
+    width: 1110;
+height: 560px;
+top: 100px;
+
+opacity: 1;
+
+border-radius: 8px;
+.lft{
+ img{
+    width: 410.23358154296875;
+height: 493;
+opacity: 1;
+position: absolute;
+top: 39px;
+left: 45.49px;
+
+}
+.oval{
+    position: absolute;
+    width: 472px;
+height: 472px;
+/* opacity: 1; */
+top: 50px;
+left: 252px;
+border-width: 10px;
+color: #f1f1f1;
+z-index: 10;
+
+
+}
+}
+
+.rightt{
+    position: absolute;
+    width: 349px;
+height: 303px;
+top: 140px;
+left: 831px;
+
+    h3{
+    font-family: Manrope;
+font-weight: 700;
+font-size: 56px;
+line-height: 58px;
+letter-spacing: 2px;
+text-transform: uppercase;
+color: #ffffff;
+
+}
+p{
+    font-family: Manrope;
+font-weight: 400;
+font-size: 15px;
+line-height: 25px;
+letter-spacing: 0px;
+color: #ffffff;
+
+}
+.btn{
+    color: #ffffff;
+    font-family: Manrope;
+font-weight: 700;
+font-size: 13px;
+letter-spacing: 1px;
+text-transform: uppercase;
+
+    width: 160px;
+height: 48px;
+opacity: 1;
+background-color:#000000;
+/* top: 255px; */
+
+}
+}
+}
+
+
+.x-speaker{
+position: relative;
+top: 100px;
+
+}
+.x-speaker .container{
+    background-color: #d9dada;
+/* width: 1110; */
+height: 320px;
+opacity: 1;
+position: absolute;
+top: 101px;
+left: 94px;
+
+
+    
+    .left{
+      position: relative;
+      top: 50px;
+ h4{
+        font-family: Manrope;
+font-weight: 700;
+font-size: 28px;
+line-height: 100%;
+letter-spacing: 2px;
+text-transform: uppercase;
+
+    }
+    button{
+        width: 160px;
+height: 48px;
+border: 1px solid black;
+background-color: #ffffff00;
+color: #000000;
+;opacity: 1;
+
+/* top: 70px;
+left: 1.5px; */
+
+    }
+
+    }
+    .right{
+        position: relative;
+        /* overflow: hidden; */
+        img{
+
+            width: 650px;
+height: 320px;
+
+margin-left: auto;
+opacity: 1;
+position: absolute;
+top: -159px;
+left: -639px;
+
+        }
+    }
+   
+
+}
+.earphones{
+  .left{
+     width: 731.54px;
+    height: 320px; 
+   
+    top: 1955px;
+    left: 83.73px;
+    img{
+      width: 731.5386352539062px;
+height: 320px;
+
+opacity: 1;
+position: relative;
+top: 590px;
+left: -15px;
+
+
+    }
+  }
+  .right{
+    position: relative;
+    width: 540px;
+height: 320px;
+background-color: #F1F1F1;
+opacity: 1;
+top: 270px;
+left: 775px;
+border-radius: 8px;
+h5{
+  position: absolute;
+  top: 90px;
+  left: 35.5px;
+  font-family: Manrope;
+font-weight: 700;
+font-size: 28px;
+line-height: 100%;
+letter-spacing: 2px;
+text-transform: uppercase;
+
+}
+button{
+  position: absolute;
+  width: 160px;
+height: 48px;
+top: 150px;
+left: 35.5px;
+opacity: 1;
+font-family: Manrope;
+font-weight: 700;
+font-size: 13px;
+line-height: 100%;
+letter-spacing: 1px;
+text-transform: uppercase;
+
+}
+
+  }
+}
+
+.man{
+  .left{
+    position: relative;
+    width: 445px;
+height: 295px;
+top: 470px;
+left: 10px;
+
+opacity: 1;
+
+    p{
+      font-family: Manrope;
+font-weight: 700;
+font-size: 40px;
+line-height: 44px;
+letter-spacing: 1.43px;
+text-transform: uppercase;
+
+    }
+    p span{
+      font-family: Manrope;
+font-weight: 700;
+font-size: 40px;
+color: #D87D4A;
+line-height: 44px;
+letter-spacing: 1.43px;
+text-transform: uppercase;
+
+    }
+    .text{
+      font-family: Manrope;
+font-weight: 400;
+font-size: 15px;
+line-height: 25px;
+letter-spacing: 0px;
+width: 445px;
+height: 175px;
+top: 120px;
+opacity: 0.5;
+
+
+    }
+  }
+  .right{
+     position: relative;
+  top: 450px;
+  /* left: 780px; */
+  width: 540px;
+  height: 588px;
+  overflow: hidden;
+    img{
+ width: auto; 
+  height: 100%;
+  transform: translateX(-100px);
+    }
+  }
+
+}
+
+footer{
+  background-color: #101010;
+    position: relative;
+  
+    height: 365px;
+    top: 585px;
+    .left{
+      h6{
+   width: 149px;
+height: 25px;
+position: absolute;
+left: 143px;
+top: 70px;
+opacity: 1;
+font-family: Manrope;
+font-weight: 700;
+font-size: 15px;
+line-height: 25px;
+letter-spacing: 2px;
+text-transform: uppercase;
+color: white;
+      }
+   
+
+    }
+
+  .right{
+   position: absolute;
+    width: 81px;
+height: 25px;
+opacity: 1;
+left: 930px;
+top: 70px;
+font-family: Manrope;
+font-weight: 700;
+font-size: 13px;
+line-height: 25px;
+letter-spacing: 2px;
+text-transform: uppercase;
+color: white;
+
+ 
+
+     
+  }
+  .foot-mid{
+    position: relative;
+    p{
+      position: absolute;
+width: 540px;
+height: 100px;
+opacity: 0.5;
+top: 160px;
+left: -614px;
+font-family: Manrope;
+font-weight: 400;
+font-size: 15px;
+line-height: 25px;
+letter-spacing: 0px;
+color: #F1F1F1;
+ }
+ .fa-square-facebook{
+   position: absolute;
+      width: 24px;
+height: 24px;
+opacity: 1;
+top: 250px;
+left: 490px;
+color: #F1F1F1;
+ }
+    .fa-twitter{
+      position: absolute;
+      width: 24px;
+height: 24px;
+opacity: 1;
+top: 250px;
+left: 550px;
+color: #F1F1F1;
+
+
+    }
+    .fa-instagram{
+ position: absolute;
+      width: 24px;
+height: 24px;
+opacity: 1;
+top: 250px;
+left: 620px;
+color: #F1F1F1;
+    }
+
+  }
+  .foot-end{
+width: 540px;
+height: 25px;
+opacity: 0.5;
+position: absolute;
+top: 323px;
+left: 143px;
+font-family: Manrope;
+font-weight: 700;
+font-size: 15px;
+line-height: 25px;
+letter-spacing: 0px;
+color:#d9dada;
+
+  }
+}
